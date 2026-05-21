@@ -1,0 +1,19 @@
+# Uploads (user-generated content)
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Environment files
+.env
+*.log
+
+# IDE / OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Composer (if used later)
+/vendor/
+composer.lock
